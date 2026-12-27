@@ -1,0 +1,319 @@
+{
+ "generated": "2026-12-27T01:35:35+00:00",
+ "packages": {
+  "nyxus-apps": {
+   "commit": "190dce947ff41be75365122e0f74232160cefff7",
+   "history": [
+    {
+     "changes": [
+      "190dce94 2026-12-26 T-0280 The bake guard really stops, and the last private names out",
+      "00d42d4b 2026-12-26 T-0280 Nothing personal in what is public: home city, an old machine, an account and private program names",
+      "5e601eb4 2026-12-25 T-0253 One font everywhere: words and numbers stand in the system's face",
+      "97bb7f3b 2026-12-25 T-0222 Only the buttons outrank the theme (VER-0547)",
+      "b36f50be 2026-12-25 T-0222 The designed empty-state button outranks the theme's bare button rule",
+      "fb26ba89 2026-12-25 T-0222 Stickies: the colour swatches stand alone on the glass, no stock pill, the seam answers the pointer",
+      "ac879b04 2026-12-24 T-0218 The small tools wear the wine line: matte cards, one hairline, meters from wine into copper",
+      "b65bdf89 2026-12-24 T-0208: the old colours are out of everything outside the shell",
+      "1d95a522 2026-12-24 T-0185 1b: the label tiers are neutral outside the shell too",
+      "d2c6f7fb 2026-12-23 feat(desktop): an item on the desktop wears its own colour icon (T-0171 piece 1)",
+      "0b5b6e51 2026-12-23 fix(t0160): the graphics-card owner step knows the new launcher; a shortcut that opens itself is refused (VER-0388)",
+      "972da6bf 2026-12-23 fix(desktop): an app's icon starts the app, by double-click, by Open and by a pin (T-0160)",
+      "0b6fc9c2 2026-12-23 fix(t0151): Disconnect leaves no copy of the token, and no old backup over a new save",
+      "31d5c434 2026-12-23 fix(t0151): no program writes over a file of the person's that it could not read",
+      "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
+      "11763ef6 2026-12-23 fix(viewer,photos,archive): a settings file that can not be read is never written over",
+      "6b390c4f 2026-12-23 fix(packaging): people are always told, and the launchers are a package too (T-0138, VER-0327 4, 5)",
+      "674463cf 2026-12-23 fix(data): a file that can not be read is never written over, one of the wrong shape is never lost",
+      "419c2356 2026-12-23 fix(desktop): a shortcut is written whole, as a new file, or not at all",
+      "ad0bc329 2026-12-23 fix(desktop): a shortcut is one clean entry whatever it is made from",
+      "34cd2edd 2026-12-23 fix(agenda): the installed agenda module has the safe load too",
+      "8152a059 2026-12-22 fix(status): Doctor and status see the session's clipboard watchers",
+      "fc592a06 2026-12-22 fix(usb): the plug-in service obeys Show a notification",
+      "6a107d11 2026-12-22 Search finds new files by itself, and Space previews desktop icons (W2-16, W2-17)",
+      "8628d161 2026-12-22 T-0096: a restore keeps passwords, networks and program data; kernel, DNS, prompt and weather checks tell the truth"
+     ],
+     "commit": "190dce947ff41be75365122e0f74232160cefff7",
+     "version": "84.20261226-1"
+    }
+   ],
+   "version": "84.20261226-1"
+  },
+  "nyxus-desktop-defaults": {
+   "commit": "64480607cda65acdc0324d9f8e94519897eb1b18",
+   "history": [
+    {
+     "changes": [
+      "bdcad33b 2026-12-25 T-0231 The browser wears the black look from its first start; Help drops a dead key",
+      "c5b8c91b 2026-12-25 From sign-in to desktop: one picture and one change",
+      "03478ec2 2026-12-24 T-0214: the installer's keyboard pages and the buttons that delete, in the 2.0 colours",
+      "2c5d909b 2026-12-24 T-0213: the plain menus, wlogout, swaync and the spare lock screen in black, white and wine",
+      "0758d309 2026-12-24 T-0207: Welcome shows its sunrise once in High contrast",
+      "973ded3d 2026-12-24 T-0210: a new terminal is pitch black and opens under the NYXUS header",
+      "97cf5dd8 2026-12-24 T-0208: the comet pulse and the second btop theme stay, in the new colours",
+      "b65bdf89 2026-12-24 T-0208: the old colours are out of everything outside the shell",
+      "1d95a522 2026-12-24 T-0185 1b: the label tiers are neutral outside the shell too",
+      "35a73d17 2026-12-24 T-0188: before the bake: the window glow is the dim wine, the unused stage aliases are archived",
+      "33ad7ee3 2026-12-23 feat(t0159): accounts made from the image run the system desktop, which updates reach",
+      "491c7752 2026-12-23 fix(accounts): every account has its Downloads, Music and other home folders",
+      "4b9c2feb 2026-12-23 T-0152: no install or update takes away what a person set",
+      "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
+      "6b390c4f 2026-12-23 fix(packaging): people are always told, and the launchers are a package too (T-0138, VER-0327 4, 5)",
+      "126dc3e9 2026-12-23 fix(packaging): desktop defaults are complete and survive a cut-off install (T-0138, VER-0320 5, 6, 7)",
+      "8ece6f1f 2026-12-23 feat(packaging): wallpapers, icons, sounds, fonts and desktop settings are packages (T-0138, row 881)",
+      "9c2a5f3b 2026-12-23 T-0137: a dense screen starts at a readable size (W1-30)",
+      "78262908 2026-12-22 fix(hypr): the release hotkey no longer keeps a debug log",
+      "a946b9b6 2026-12-22 T-0111 cycle 2: every keyboard you plug in types at login, and alarms are proven to ring through Do Not Disturb (VER-0252, PRP-0275)",
+      "f7039e56 2026-12-22 Audit Pack 8: ask before the screen is copied or a new keyboard types, and alarms that were missed say so (D2, F5 follow-up)",
+      "9de7fe12 2026-12-22 T-0121: nyxus-4k in the GTK settings; applying a look keeps it (PRP-0291)",
+      "c7e2c04f 2026-12-22 T-0121: nyxus-4k as the default icon theme (LookIcons, Qt, apply-shell); 4K walls sync",
+      "f1e57f70 2026-12-22 Window keys inside the shell, Snap Assist and Snap Groups (W2-19)",
+      "d4e9b426 2026-12-22 Wave 2 craft: a Pause that lasts, paste where you were, printers and scanners, settings history, what changed before it broke (W2-18, W2-20, W2-25, W2-28)",
+      "53b5e5dd 2026-12-22 T-0118: Game Mode restores what it changed; fullscreen-only VRR, power profile, game rules",
+      "895a53a4 2026-12-22 T-0092 (TK-0287): audit pack 3, lock and power (B2, B3, E1, E2, F3, F4)"
+     ],
+     "commit": "64480607cda65acdc0324d9f8e94519897eb1b18",
+     "version": "116.20261225-1"
+    }
+   ],
+   "version": "116.20261225-1"
+  },
+  "nyxus-hyprland056": {
+   "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
+   "history": [
+    {
+     "changes": [
+      "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
+      "6b390c4f 2026-12-23 fix(packaging): people are always told, and the launchers are a package too (T-0138, VER-0327 4, 5)"
+     ],
+     "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
+     "version": "8.20261223-1"
+    }
+   ],
+   "version": "8.20261223-1"
+  },
+  "nyxus-keyring": {
+   "commit": "cdd0a7be11e4151b9ead34f7d377e415f811e36a",
+   "history": [
+    {
+     "changes": [
+      "cdd0a7be 2026-12-25 T-0235 An update holds back a package whose folder is a link, repairs a cut-off Hyprland pin, and closes old restore points",
+      "1f2a1771 2026-12-23 fix(updates): a power cut never leaves the updater or the login screen stuck (T-0138)",
+      "55cf9f69 2026-12-23 fix(updates): a repair that is cut off itself leaves no copies behind (T-0138)",
+      "a22753f8 2026-12-23 fix(updates): plain strings in left_out, for shellcheck (T-0138)",
+      "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
+      "cec8de6d 2026-12-23 fix(updates): an update goes through or says what is wrong (T-0138, VER-0327 1, 2, 3)",
+      "6b390c4f 2026-12-23 fix(packaging): people are always told, and the launchers are a package too (T-0138, VER-0327 4, 5)",
+      "63353f55 2026-12-23 fix(updates): a 1.0 install gets through its first update (T-0138, VER-0320 1, PRP-0325)",
+      "05f27564 2026-12-22 T-0107: every gate in step with the landed v2.0 builds",
+      "41998633 2026-12-22 T-0112: updates that are not cut short, guarded packages, bounded snapshots, a real backup timer and honest security status"
+     ],
+     "commit": "cdd0a7be11e4151b9ead34f7d377e415f811e36a",
+     "version": "39.20261225-1"
+    }
+   ],
+   "version": "39.20261225-1"
+  },
+  "nyxus-look": {
+   "commit": "cdd0a7be11e4151b9ead34f7d377e415f811e36a",
+   "history": [
+    {
+     "changes": [
+      "cdd0a7be 2026-12-25 T-0235 An update holds back a package whose folder is a link, repairs a cut-off Hyprland pin, and closes old restore points",
+      "2e094a11 2026-12-24 T-0212: a white browser logo, a black \"shell stopped\" card, no dead labels",
+      "b65bdf89 2026-12-24 T-0208: the old colours are out of everything outside the shell",
+      "0f87523f 2026-12-24 T-0191: a battery that charges is a clear green bolt",
+      "219ee9c4 2026-12-24 T-0185 step 2: every icon is pure white on near-black glass",
+      "e2dbba34 2026-12-23 T-0183: apps, folders and file types are dark glass, white and silver; the bar's devices and tile letters too",
+      "bccc668e 2026-12-23 feat(icons): the missing drawings and names, and a browser keeps its own logo (T-0171 piece 8)",
+      "31a12b6e 2026-12-23 feat(weather, widgets): every sky is its colour drawing, and fog is not an eye (T-0171 piece 3)",
+      "0c7c7ec1 2026-12-23 T-0133: round 2, the six faults of VER-0345",
+      "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
+      "728808a3 2026-12-23 T-0133: the charging bolt reads at bar size",
+      "1124f684 2026-12-23 T-0133: bar tiles, their mirrors, Start and the Files grid draw the nyxus-4k icons",
+      "6b390c4f 2026-12-23 fix(packaging): people are always told, and the launchers are a package too (T-0138, VER-0327 4, 5)",
+      "126dc3e9 2026-12-23 fix(packaging): desktop defaults are complete and survive a cut-off install (T-0138, VER-0320 5, 6, 7)",
+      "8ece6f1f 2026-12-23 feat(packaging): wallpapers, icons, sounds, fonts and desktop settings are packages (T-0138, row 881)",
+      "fd197c3e 2026-12-22 T-0094 (TK-0310): the Bluetooth rune, NYXUS-Dark behind the theme, and a green asset gate",
+      "f0920aea 2026-12-22 T-0094 (TK-0290): Nyxus 4K, a whole-system icon theme in obsidian glass, plum and pearl"
+     ],
+     "commit": "cdd0a7be11e4151b9ead34f7d377e415f811e36a",
+     "version": "28.20261225-1"
+    }
+   ],
+   "version": "28.20261225-1"
+  },
+  "nyxus-media": {
+   "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
+   "history": [
+    {
+     "changes": [
+      "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
+      "6b390c4f 2026-12-23 fix(packaging): people are always told, and the launchers are a package too (T-0138, VER-0327 4, 5)"
+     ],
+     "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
+     "version": "42.20261223-1"
+    }
+   ],
+   "version": "42.20261223-1"
+  },
+  "nyxus-settings-defaults": {
+   "commit": "6015bd64cb968a71d2309b5629b7d2c20b570893",
+   "history": [
+    {
+     "changes": [
+      "6015bd64 2026-12-24 T-0191: the palette's twin and the theme-switch gate follow the neutral ladder",
+      "1f2a1771 2026-12-23 fix(updates): a power cut never leaves the updater or the login screen stuck (T-0138)",
+      "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
+      "6b390c4f 2026-12-23 fix(packaging): people are always told, and the launchers are a package too (T-0138, VER-0327 4, 5)",
+      "7adca97d 2026-12-23 fix(security): the password-file repair proves what it says (T-0138, VER-0320 2, 3, 4, 7)",
+      "8cd76f7d 2026-12-23 fix(security): updates close the 1.0 images' world-readable password files (T-0138, PRP-0257)",
+      "41998633 2026-12-22 T-0112: updates that are not cut short, guarded packages, bounded snapshots, a real backup timer and honest security status",
+      "0ea8c9e8 2026-12-22 T-0104: password files are root-only on the image, and a bake that breaks that fails"
+     ],
+     "commit": "6015bd64cb968a71d2309b5629b7d2c20b570893",
+     "version": "46.20261224-1"
+    }
+   ],
+   "version": "46.20261224-1"
+  },
+  "nyxus-shell": {
+   "commit": "190dce947ff41be75365122e0f74232160cefff7",
+   "history": [
+    {
+     "changes": [
+      "190dce94 2026-12-26 T-0280 The bake guard really stops, and the last private names out",
+      "00d42d4b 2026-12-26 T-0280 Nothing personal in what is public: home city, an old machine, an account and private program names",
+      "fd867f02 2026-12-26 T-0262 The documents name only what is published, and the old September page is out",
+      "df4145cf 2026-12-26 T-0278 The music line in the bar: strokes at 1.6, light at 1.5, as the owner chose it on the live bar",
+      "7f5ecfbb 2026-12-26 T-0278 The music line in the bar is calmer: strokes at 1.0 instead of 1.7, light at 0.8 instead of 1.8",
+      "fc3d0b7e 2026-12-26 T-0277 test: listed in the shell's runner, and it takes the shell folder as the other tests do",
+      "afe92a96 2026-12-26 T-0277 The shell listens with one ear: the fallback sound feed stops as soon as the engine delivers",
+      "e471b802 2026-12-26 T-0275 Media: a home that never had a Music folder gets the friendly start, not a lost drive",
+      "58414e91 2026-12-26 T-0275 English word list: the new sentences",
+      "9b5c30a9 2026-12-26 T-0275 Tests: the mix page at half a screen is really a mix",
+      "6cf6e500 2026-12-26 T-0275 Tests: half a screen with a song playing, a change that could not be saved, a folder that is away",
+      "cbd9aed0 2026-12-26 T-0275 Media, check of 74bd5269: keys break into a second line, figures follow the listing, the line over the curve is true",
+      "74bd5269 2026-12-26 T-0275 The English list, once, for the hand-in",
+      "f5c234bd 2026-12-26 T-0275 Media: the smallest window: presets keep their size and scroll, the song name is whole",
+      "5e8c1afd 2026-12-26 T-0275 Media: the sentence over the Easy Effects presets is plain text",
+      "b936a81d 2026-12-26 T-0275 Media: the tabs of Now Playing stay in place, presets fill their card, a low window",
+      "099984f9 2026-12-26 T-0275 Media: half a screen, few songs, no songs",
+      "a9a2ae43 2026-12-26 T-0275 Media: every page full and true, for a new account too",
+      "dd1046ef 2026-12-26 T-0275 Media: the window shows the names and mixes the helper works out; an older library opens unchanged",
+      "3c9c5df4 2026-12-26 T-0275 Media: the Spanish and French files stay exactly as on ship (owner: English only)",
+      "2c167951 2026-12-26 T-0272 Settings, Media: the song count of a new account is said once in the overview, not twice",
+      "436d1657 2026-12-26 T-0272 Settings, Media: a new account gets whole words and no hole; the test measures both",
+      "39805cce 2026-12-26 T-0259 Photos passes over a picture that cannot be drawn, and the owner's own photographs come first",
+      "545a1b8b 2026-12-26 T-0272 Settings, Media: heard songs without an artist are not nobody; its test case",
+      "63ca3209 2026-12-26 T-0272 Settings, Media: found by the search, an unknown artist is not nobody, whole titles in a small window",
+      "3e538b38 2026-12-26 T-0272 Settings, Media: songs heard, the library, and the equalizer that is really heard",
+      "7bdf9cbd 2026-12-26 T-0258 test: a short folder that can be written inside the runner's fence too",
+      "e36f1753 2026-12-26 T-0258 test: the window finds, forgives a slip, plays the best hit and shows whole covers",
+      "56a29e36 2026-12-26 T-0258 The language files after the join",
+      "0c9b3a6b 2026-12-26 T-0258 Media, part 2: search, Home and the detail pages in the real window",
+      "da547383 2026-12-26 T-0258 Media, part 2: the artist and genre pages lead on",
+      "5138335e 2026-12-26 T-0258 Media, part 2: search that forgives a slip, a third row on Home",
+      "6e945507 2026-12-26 T-0258 Media, part 1: the new frame",
+      "3bf50b88 2026-12-26 T-0259 Desktop widgets: two more styles, Open and Board, and Photos as the seventh widget",
+      "ed11c3b1 2026-12-25 Join: five solved font exceptions out",
+      "ce0a20af 2026-12-25 T-0268 Hardware: a built-in chip has no memory of its own, the drive's temperature is its Composite, the signal graph says the real dBm",
+      "859d4b11 2026-12-25 T-0246 Processor page: the strip at its foot is whole in a small window; Condition's boards have their Settings button again",
+      "8248e291 2026-12-25 T-0260 The test asks for the plan's state after a format, and gives the last part its own stick",
+      "e4f74c15 2026-12-25 T-0260 Drives: the identity is trimmed in one place for the plan and the format, so an empty column does not refuse the same drive",
+      "39df9cbf 2026-12-25 T-0260 Drives: after a format the old plan is gone at once, and two unreadable identities are not the same drive"
+     ],
+     "commit": "190dce947ff41be75365122e0f74232160cefff7",
+     "version": "1046.20261226-1"
+    }
+   ],
+   "version": "1046.20261226-1"
+  },
+  "nyxus-tools": {
+   "commit": "00d42d4ba937deebc3dd61be2a300efc87e1575e",
+   "history": [
+    {
+     "changes": [
+      "00d42d4b 2026-12-26 T-0280 Nothing personal in what is public: home city, an old machine, an account and private program names",
+      "5e601eb4 2026-12-25 T-0253 One font everywhere: words and numbers stand in the system's face",
+      "22c21905 2026-12-25 T-0256 The widgets have one style: the six turned-down ones leave the build",
+      "22cd14c0 2026-12-25 T-0252 Phone: a dead KDE Connect is said, never 'No phone in sight'",
+      "81715aae 2026-12-25 nyxus-hold-picture: back to the checked version; stopping at another console did not uncover it",
+      "b4ed8320 2026-12-25 The text sign-in is always seen: the held picture is ended and the console cleared before it",
+      "a06fa9e0 2026-12-25 The sign-in's loading limit and the held picture no longer follow the computer's clock",
+      "cdd0a7be 2026-12-25 T-0235 An update holds back a package whose folder is a link, repairs a cut-off Hyprland pin, and closes old restore points",
+      "0706c2c2 2026-12-25 T-0234 A pipe in place of the launcher's log or note does not stop the browser",
+      "78923c6a 2026-12-25 T-0210 A new terminal shows the Nyxus swirl beside the name, in dots, where the window has the room",
+      "7297d62c 2026-12-25 nyxus-greeter: a picture that ends or freezes always gives way to the next sign-in",
+      "bdcad33b 2026-12-25 T-0231 The browser wears the black look from its first start; Help drops a dead key",
+      "4488f01c 2026-12-25 nyxus-hold-picture: keep the planet by the clock, not by a count, so a busy machine shows no extra black",
+      "d710481c 2026-12-25 The owner's step for the sign-in: plan, install, check, undo; and no text line in the held picture",
+      "c5b8c91b 2026-12-25 From sign-in to desktop: one picture and one change",
+      "544bd6ea 2026-12-25 The sign-in is one small program: the picture, the same picture without the graphics card, then text",
+      "78477df3 2026-12-24 Join t0212 round 2: six shortcut names back in Help, the typed installer in the 2.0 colours",
+      "190423a5 2026-12-24 T-0210: terminal profiles offer White and Wine, and the two red checks are green",
+      "2c5d909b 2026-12-24 T-0213: the plain menus, wlogout, swaync and the spare lock screen in black, white and wine",
+      "2e094a11 2026-12-24 T-0212: a white browser logo, a black \"shell stopped\" card, no dead labels",
+      "973ded3d 2026-12-24 T-0210: a new terminal is pitch black and opens under the NYXUS header",
+      "b65bdf89 2026-12-24 T-0208: the old colours are out of everything outside the shell",
+      "d7cfc0b9 2026-12-24 T-0207: the alien is out of 2.0",
+      "f174f0e8 2026-12-24 T-0202: the terminal header wears the 2.0 colours",
+      "9d19103e 2026-12-24 T-0199: two screensavers, the classic star sky and the clock; the glass planet is not offered in 2.0",
+      "61c6f8fd 2026-12-23 fix(settings, sign-in): a computer on a cable says Wired; no 'filters off' notice at every sign-in (T-0178)",
+      "08e545b3 2026-12-23 fix(notices): one full disk, one notice; the third missed night is counted by the calendar (T-0162 round 3)",
+      "58021f1f 2026-12-23 fix(notices): an ejected drive is never called pulled out; only what stops the printer is told; heard again after sleep; a first missed backup is silent (T-0162 round 2)",
+      "4ab97dda 2026-12-23 T-0146 round 3: the USB page counts disks in one list; sharing, backup and small readings",
+      "f1183b92 2026-12-23 fix(lock): the guard locks with the Nyxus lock on the system desktop (T-0159 round 2)",
+      "3fcd3fee 2026-12-23 WIP T-0162: notices for printer, batteries, internet, backup, pulled and full drives",
+      "33ad7ee3 2026-12-23 feat(t0159): accounts made from the image run the system desktop, which updates reach",
+      "abd7a30e 2026-12-23 T-0146: six readings made true",
+      "972da6bf 2026-12-23 fix(desktop): an app's icon starts the app, by double-click, by Open and by a pin (T-0160)",
+      "019dc128 2026-12-23 fix(recover): reinstall never empties a folder that is a link, and says Done only when it is (T-0154)",
+      "f45616bb 2026-12-23 fix(recover): reinstall names packages that exist, and brings the desktop back (T-0154, PRP-0401)",
+      "31d5c434 2026-12-23 fix(t0151): no program writes over a file of the person's that it could not read",
+      "1f2a1771 2026-12-23 fix(updates): a power cut never leaves the updater or the login screen stuck (T-0138)",
+      "55cf9f69 2026-12-23 fix(updates): a repair that is cut off itself leaves no copies behind (T-0138)",
+      "a22753f8 2026-12-23 fix(updates): plain strings in left_out, for shellcheck (T-0138)"
+     ],
+     "commit": "00d42d4ba937deebc3dd61be2a300efc87e1575e",
+     "version": "369.20261226-1"
+    }
+   ],
+   "version": "369.20261226-1"
+  },
+  "nyxus-wallpapers": {
+   "commit": "d7cfc0b92c5f09d7f69c3af17a7e4ec1fc7d1079",
+   "history": [
+    {
+     "changes": [
+      "d7cfc0b9 2026-12-24 T-0207: the alien is out of 2.0",
+      "25815dd8 2026-12-24 T-0190: the shipped wallpapers take the 2.0 colours (no violet), with the way back",
+      "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
+      "6b390c4f 2026-12-23 fix(packaging): people are always told, and the launchers are a package too (T-0138, VER-0327 4, 5)",
+      "8ece6f1f 2026-12-23 feat(packaging): wallpapers, icons, sounds, fonts and desktop settings are packages (T-0138, row 881)",
+      "cf064246 2026-12-22 T-0123: ship all twelve 4K wallpapers",
+      "8919d77b 2026-12-22 T-0098 (TK-0305): the Cosmos v2 wallpaper, the meteor shower again and harder",
+      "05b744f1 2026-12-21 T-0087 (TK-0282): the Pillars wallpaper, three columns of dust on a pure black sky",
+      "9985d12b 2026-12-21 T-0053 (TK-0272): the signature wallpaper, and round stars on 4K screens"
+     ],
+     "commit": "d7cfc0b92c5f09d7f69c3af17a7e4ec1fc7d1079",
+     "version": "17.20261224-1"
+    }
+   ],
+   "version": "17.20261224-1"
+  },
+  "quickshell": {
+   "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
+   "history": [
+    {
+     "changes": [
+      "(rebuild, no source changes)"
+     ],
+     "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
+     "version": "0.3.2-1.2"
+    }
+   ],
+   "version": "0.3.2-1.2"
+  }
+ },
+ "release_commit": "7bf2fe253e47a57208887241fc3734247b47d854"
+}
