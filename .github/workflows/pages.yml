@@ -1,0 +1,58 @@
+name: Deploy nyxus-repo Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Assemble signed pacman repo
+        run: |
+          set -euo pipefail
+          mkdir -p _site/x86_64
+          cp -a .nojekyll README.md nyxus-signing.asc _site/
+          cp -a x86_64/* _site/x86_64/
+          curl -fSL -o "_site/x86_64/nyxus-wallpapers-20.20261228-1-any.pkg.tar.zst"             "https://github.com/Joeythekidd/nyxus-repo/releases/download/v2.1.0-766c46de/nyxus-wallpapers-20.20261228-1-any.pkg.tar.zst"
+          printf '%s  _site/x86_64/%s\n' "f5a5ce9b962b3374c578d937bbc950316e6fdf436ca0b09c117ce90d07b8ed26" "nyxus-wallpapers-20.20261228-1-any.pkg.tar.zst" | sha256sum -c -
+          G=$(mktemp -d)
+          chmod 700 "$G"
+          GNUPGHOME="$G" gpg --batch -q --import _site/nyxus-signing.asc
+          ok=0
+          for s in _site/x86_64/*.sig; do
+            GNUPGHOME="$G" gpg --batch --verify "$s" "${s%.sig}" >/dev/null 2>&1
+            ok=$((ok + 1))
+          done
+          rm -rf "$G"
+          echo "Verified $ok/16 GPG signatures"
+          [ "$ok" -eq 16 ]
+          [ "$(find _site -type l | wc -l)" -eq 0 ]
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

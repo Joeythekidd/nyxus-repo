@@ -1,9 +1,19 @@
 {
- "generated": "2026-12-27T01:35:35+00:00",
+ "generated": "2026-12-29T04:23:55+00:00",
  "packages": {
   "nyxus-apps": {
-   "commit": "190dce947ff41be75365122e0f74232160cefff7",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "32665433 2026-12-28 T-0322: pre-bake polish for Help, nyxus-recover, GTK About licence, and v2.1 CHANGELOG",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers",
+      "cf21d353 2026-12-25 T-0249: notices leave by themselves, and nothing lies on top of a card"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "89.20261228-1"
+    },
     {
      "changes": [
       "190dce94 2026-12-26 T-0280 The bake guard really stops, and the last private names out",
@@ -36,11 +46,23 @@
      "version": "84.20261226-1"
     }
    ],
-   "version": "84.20261226-1"
+   "version": "89.20261228-1"
   },
   "nyxus-desktop-defaults": {
-   "commit": "64480607cda65acdc0324d9f8e94519897eb1b18",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers",
+      "c3b59cb0 2026-12-28 T-0317 cycle 3: no pinned header over the text of a terminal that was already open",
+      "6047ea23 2026-12-28 T-0317: the terminal's header can stay at the top (Settings > Terminal > Header)",
+      "155a9a75 2026-12-28 T-0317 cycle 2: a shader somebody wrote into user.conf by hand is kept",
+      "aa2c2a01 2026-12-28 T-0317: the terminal's ASCII scene and the still sky behind app windows"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "122.20261228-1"
+    },
     {
      "changes": [
       "bdcad33b 2026-12-25 T-0231 The browser wears the black look from its first start; Help drops a dead key",
@@ -75,11 +97,19 @@
      "version": "116.20261225-1"
     }
    ],
-   "version": "116.20261225-1"
+   "version": "122.20261228-1"
   },
   "nyxus-hyprland056": {
-   "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "10.20261228-1"
+    },
     {
      "changes": [
       "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
@@ -89,11 +119,22 @@
      "version": "8.20261223-1"
     }
    ],
-   "version": "8.20261223-1"
+   "version": "10.20261228-1"
   },
   "nyxus-keyring": {
-   "commit": "cdd0a7be11e4151b9ead34f7d377e415f811e36a",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers",
+      "4fcaad83 2026-12-27 T-0301: what cannot be looked at is not called broken, and a cut-off repair is done again",
+      "ca954815 2026-12-27 T-0301: a power cut in a kernel update always leaves a kernel that starts",
+      "2cedfc38 2026-12-25 The sign-in screen and the start-up animation reach people by update (T-0241)"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "44.20261228-1"
+    },
     {
      "changes": [
       "cdd0a7be 2026-12-25 T-0235 An update holds back a package whose folder is a link, repairs a cut-off Hyprland pin, and closes old restore points",
@@ -111,11 +152,19 @@
      "version": "39.20261225-1"
     }
    ],
-   "version": "39.20261225-1"
+   "version": "44.20261228-1"
   },
   "nyxus-look": {
-   "commit": "cdd0a7be11e4151b9ead34f7d377e415f811e36a",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "30.20261228-1"
+    },
     {
      "changes": [
       "cdd0a7be 2026-12-25 T-0235 An update holds back a package whose folder is a link, repairs a cut-off Hyprland pin, and closes old restore points",
@@ -140,11 +189,19 @@
      "version": "28.20261225-1"
     }
    ],
-   "version": "28.20261225-1"
+   "version": "30.20261228-1"
   },
   "nyxus-media": {
-   "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "44.20261228-1"
+    },
     {
      "changes": [
       "f5bc0230 2026-12-23 fix(updates): a cut-off update is finished, whatever happened since (T-0138, VER-0338)",
@@ -154,11 +211,21 @@
      "version": "42.20261223-1"
     }
    ],
-   "version": "42.20261223-1"
+   "version": "44.20261228-1"
   },
   "nyxus-settings-defaults": {
-   "commit": "6015bd64cb968a71d2309b5629b7d2c20b570893",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers",
+      "2446f111 2026-12-27 T-0315: the boot menu guard against a cut-off kernel update comes with nyxus-tools",
+      "c5eef3ba 2026-12-27 security(T-0313): encryption ticked by default, TPM2 with a PIN, guardian at sign-in, kernel and SSH hardening"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "51.20261228-1"
+    },
     {
      "changes": [
       "6015bd64 2026-12-24 T-0191: the palette's twin and the theme-switch gate follow the neutral ladder",
@@ -174,11 +241,57 @@
      "version": "46.20261224-1"
     }
    ],
-   "version": "46.20261224-1"
+   "version": "51.20261228-1"
   },
   "nyxus-shell": {
-   "commit": "190dce947ff41be75365122e0f74232160cefff7",
+   "commit": "766c46de4cb26a14fa5b9b1c0700fa09a9989c5e",
    "history": [
+    {
+     "changes": [
+      "766c46de 2026-12-28 T-0326: System Monitor shows how hard an Intel GPU works, not how long it was awake",
+      "7be692f8 2026-12-28 T-0327: the bar's smoke costs the GPU a third less, with the same picture",
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "6ed5ed6d 2026-12-28 T-0324: ship 6 4K 16:9 ASCII wallpapers, curated corner-art mix, and sweep teardown guard",
+      "a6d329ad 2026-12-28 T-0319 cycle 2: Calendar, Store and Hardware show the whole piece; never a frame of art under a word",
+      "32665433 2026-12-28 T-0322: pre-bake polish for Help, nyxus-recover, GTK About licence, and v2.1 CHANGELOG",
+      "08ce549c 2026-12-28 T-0319: every corner follows Files; the constellation moves into the index",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers",
+      "3173f5a4 2026-12-28 T-0321: rename MediaTone root id from tone to tonePage to fix SetButton.tone shadowing",
+      "c3b59cb0 2026-12-28 T-0317 cycle 3: no pinned header over the text of a terminal that was already open",
+      "30d8a57e 2026-12-28 T-0317: twenty settings pages get a piece of the sky behind their cards",
+      "6047ea23 2026-12-28 T-0317: the terminal's header can stay at the top (Settings > Terminal > Header)",
+      "155a9a75 2026-12-28 T-0317 cycle 2: a shader somebody wrote into user.conf by hand is kept",
+      "1b6fd144 2026-12-28 fix(SessionEnd): use long-jobs as /bin/sh -c $0 label (T-0318)",
+      "aa2c2a01 2026-12-28 T-0317: the terminal's ASCII scene and the still sky behind app windows",
+      "dbae2ad9 2026-12-27 T-0311: World Clock steady Repeater, Media ctl cap, history-clear play counts, ship-drift regex scanner",
+      "65db019c 2026-12-27 T-0310: Editor symlink/autosave/copy status, ContextMenu release-dismiss, HardwareCaps & UpdateWatch timeouts",
+      "2c1e7fa1 2026-12-27 T-0309: UI polish & telemetry accuracy (PRP-0489/0490/0499/0514/0515/0516)",
+      "b60d7ade 2026-12-27 T-0308: Shell safety, hygiene, and flaky-test hardening (PRP-0520/0519/0108/0127/0120)",
+      "d0c2048a 2026-12-27 T-0269 Mail and Notes: the five faults of VER-0630",
+      "fca219ba 2026-12-27 T-0306: fix Beat dark-wake engine restart race and move check script scratch to tempdirs",
+      "7e6de688 2026-12-27 T-0305: pause Hardware.qml poll when hidden and fix fallback exit 255 message",
+      "83ea171e 2026-12-27 T-0297 With every screen off the shell stops drawing: music bars, sky, planet, widgets and the Media window rest",
+      "fa9f54f6 2026-12-27 T-0248 The hidden page never has the keyboard, and what has passed is not \"what comes next\" (VER-0656)",
+      "528ad232 2026-12-27 T-0194 Glass planet: the swirls drift slowly and the ball has no outline; the sky test holds the 2.0 colours",
+      "e08ffc98 2026-12-27 T-0249 Notices: a mouse that lies still lets the cards go, whatever the desktop tells about it (VER-0653)",
+      "5424f4a5 2026-12-27 T-0248 The top drop-down is the day at a glance, the script editor one click away",
+      "370a7330 2026-12-27 T-0248 The band's figures say what they are: the network in Sys's own words, updates never alone as 'never'",
+      "93664d0c 2026-12-27 T-0248 The weather mark becomes its own file: a bound inline component cannot be lent across files",
+      "39067708 2026-12-27 T-0248 The weather mark moves onto the band, breaking the cycle that crashed the shell",
+      "05ffd42b 2026-12-27 T-0248 The top drop-down opens on a glance band",
+      "266925af 2026-12-27 T-0295 Restart, Shut down and Log out ask first while a backup, a restore or an update is running",
+      "18c58fc3 2026-12-27 T-0296 System Monitor: \"Storage stalls\" is said only while a drive is at work",
+      "5646e428 2026-12-27 T-0279 Media: the music goes on after the last song, the library is there at once, no press without an answer",
+      "a82a1176 2026-12-27 T-0269 Mail: one question for a letter that may have gone out already",
+      "0ec31cce 2026-12-27 T-0269 Mail and Notes: a letter goes out at most once, and nothing is lost",
+      "48b133c8 2026-12-26 T-0276 Unread days are never shown as empty, every size of the windows holds its words",
+      "79764905 2026-12-26 T-0276 (wip) the small month's name keeps its room rule",
+      "0e38849d 2026-12-26 T-0276 (wip) the needle does not run through 'not read'",
+      "1d1fa841 2026-12-26 T-0276 (wip) the Help step starts from a healthy page"
+     ],
+     "commit": "766c46de4cb26a14fa5b9b1c0700fa09a9989c5e",
+     "version": "1159.20261228-1"
+    },
     {
      "changes": [
       "190dce94 2026-12-26 T-0280 The bake guard really stops, and the last private names out",
@@ -226,11 +339,33 @@
      "version": "1046.20261226-1"
     }
    ],
-   "version": "1046.20261226-1"
+   "version": "1159.20261228-1"
   },
   "nyxus-tools": {
-   "commit": "00d42d4ba937deebc3dd61be2a300efc87e1575e",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "32665433 2026-12-28 T-0322: pre-bake polish for Help, nyxus-recover, GTK About licence, and v2.1 CHANGELOG",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers",
+      "6047ea23 2026-12-28 T-0317: the terminal's header can stay at the top (Settings > Terminal > Header)",
+      "aa2c2a01 2026-12-28 T-0317: the terminal's ASCII scene and the still sky behind app windows",
+      "2446f111 2026-12-27 T-0315: the boot menu guard against a cut-off kernel update comes with nyxus-tools",
+      "4fcaad83 2026-12-27 T-0301: what cannot be looked at is not called broken, and a cut-off repair is done again",
+      "ca954815 2026-12-27 T-0301: a power cut in a kernel update always leaves a kernel that starts",
+      "5a65e9c2 2026-12-27 T-0312: calm repair-in-progress notice & hide rollback in nyxus-selfcheck --notify (PRP-0548)",
+      "324c8564 2026-12-27 security(T-0307): guardian faults fixed, staged hardening script, exact locked-file patches",
+      "b60d7ade 2026-12-27 T-0308: Shell safety, hygiene, and flaky-test hardening (PRP-0520/0519/0108/0127/0120)",
+      "7e6de688 2026-12-27 T-0305: pause Hardware.qml poll when hidden and fix fallback exit 255 message",
+      "cf21d353 2026-12-25 T-0249: notices leave by themselves, and nothing lies on top of a card",
+      "43efdca5 2026-12-25 Making the start-up images again takes a few minutes, and the update says so (T-0241)",
+      "0feeeff6 2026-12-25 nyxus-signin-files: an image that cannot be read, nothing left behind by a cut (T-0241)",
+      "2cedfc38 2026-12-25 The sign-in screen and the start-up animation reach people by update (T-0241)"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "392.20261228-1"
+    },
     {
      "changes": [
       "00d42d4b 2026-12-26 T-0280 Nothing personal in what is public: home city, an old machine, an account and private program names",
@@ -278,11 +413,20 @@
      "version": "369.20261226-1"
     }
    ],
-   "version": "369.20261226-1"
+   "version": "392.20261228-1"
   },
   "nyxus-wallpapers": {
-   "commit": "d7cfc0b92c5f09d7f69c3af17a7e4ec1fc7d1079",
+   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
    "history": [
+    {
+     "changes": [
+      "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
+      "6ed5ed6d 2026-12-28 T-0324: ship 6 4K 16:9 ASCII wallpapers, curated corner-art mix, and sweep teardown guard",
+      "f3925ebe 2026-12-28 T-0320: private licence, encryption and boot menu docs, hidden GRUB, start-up image with this computer's drivers"
+     ],
+     "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+     "version": "20.20261228-1"
+    },
     {
      "changes": [
       "d7cfc0b9 2026-12-24 T-0207: the alien is out of 2.0",
@@ -299,7 +443,7 @@
      "version": "17.20261224-1"
     }
    ],
-   "version": "17.20261224-1"
+   "version": "20.20261228-1"
   },
   "quickshell": {
    "commit": "f5bc023072e9f2b2be8d680f217feeb671d13e54",
@@ -315,5 +459,5 @@
    "version": "0.3.2-1.2"
   }
  },
- "release_commit": "7bf2fe253e47a57208887241fc3734247b47d854"
+ "release_commit": "766c46de4cb26a14fa5b9b1c0700fa09a9989c5e"
 }
