@@ -1,9 +1,20 @@
 {
- "generated": "2026-12-29T04:23:55+00:00",
+ "generated": "2026-12-31T07:38:49+00:00",
  "packages": {
   "nyxus-apps": {
-   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+   "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
    "history": [
+    {
+     "changes": [
+      "76379f9b 2026-12-29 T-0347 (TK-1207): backend, store, mail, and backup fixes (PRP-0185/0404/0206/0209/0425/0181/0308)",
+      "b9010fda 2026-12-29 T-0349 (TK-1209): gates, tests, and docs polish (PRP-0380/0128/0153/0364/0218/0318/0339/0432/0353/0466/0469/0146)",
+      "2bca5335 2026-12-29 T-0339: separate doctor restore-points/backup checks and tighten scale baseline",
+      "82c7a1d9 2026-12-29 T-0331: fix glass_rich missing-key default and Firewall apply pkexec timeout",
+      "5ad2dc7d 2026-12-28 T-0328: v2.1.1 hygiene fixes (lint, hardware-io Intel GPU, notes trash lock, updater error honesty, test flakes)"
+     ],
+     "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
+     "version": "95.20261230-1"
+    },
     {
      "changes": [
       "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
@@ -46,11 +57,18 @@
      "version": "84.20261226-1"
     }
    ],
-   "version": "89.20261228-1"
+   "version": "95.20261230-1"
   },
   "nyxus-desktop-defaults": {
-   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+   "commit": "b4cdfa9b1c45f100f0d73f3c5eaff42474822277",
    "history": [
+    {
+     "changes": [
+      "b4cdfa9b 2026-12-29 T-0345: shell restart backoff wake, Game Mode DND-off, Hyprland env/sources, apply-shell hypr/scripts & docs (TK-1200)"
+     ],
+     "commit": "b4cdfa9b1c45f100f0d73f3c5eaff42474822277",
+     "version": "123.20261229-1"
+    },
     {
      "changes": [
       "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
@@ -97,7 +115,7 @@
      "version": "116.20261225-1"
     }
    ],
-   "version": "122.20261228-1"
+   "version": "123.20261229-1"
   },
   "nyxus-hyprland056": {
    "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
@@ -122,8 +140,15 @@
    "version": "10.20261228-1"
   },
   "nyxus-keyring": {
-   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+   "commit": "2681b7404cc46875c55b2095dfde00da101a2b7d",
    "history": [
+    {
+     "changes": [
+      "2681b740 2026-12-29 nyxus-update --repair: take a kernel that is downloaded already from the disk (T-0350, PRP-0590)"
+     ],
+     "commit": "2681b7404cc46875c55b2095dfde00da101a2b7d",
+     "version": "45.20261229-1"
+    },
     {
      "changes": [
       "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
@@ -152,7 +177,7 @@
      "version": "39.20261225-1"
     }
    ],
-   "version": "44.20261228-1"
+   "version": "45.20261229-1"
   },
   "nyxus-look": {
    "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
@@ -244,8 +269,43 @@
    "version": "51.20261228-1"
   },
   "nyxus-shell": {
-   "commit": "766c46de4cb26a14fa5b9b1c0700fa09a9989c5e",
+   "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
    "history": [
+    {
+     "changes": [
+      "2e820d09 2026-12-30 T-0347 (TK-1233): harden Flathub verified AppStream & cache I/O (Cycle 2)",
+      "a662c43d 2026-12-30 Nyx's eyes in the bar's smoke while Hey Nyxus speaks: built, off by default (T-0352)",
+      "749932d1 2026-12-30 fix(quickshell): eliminate top-of-screen invisible click shields (T-0354)",
+      "502f5938 2026-12-30 T-0304: Calendar's four findings (VER-0782), and five more apps open faster",
+      "092e469b 2026-12-29 Calendar opens in under half the time: what nobody sees yet comes in after the window (T-0304)",
+      "4c76ac52 2026-12-29 T-0348 (TK-1210): QML UI reliability, focus, toast IPC/cleanup, watcher pdeathsig, and editor find/replace fixes",
+      "76379f9b 2026-12-29 T-0347 (TK-1207): backend, store, mail, and backup fixes (PRP-0185/0404/0206/0209/0425/0181/0308)",
+      "b9010fda 2026-12-29 T-0349 (TK-1209): gates, tests, and docs polish (PRP-0380/0128/0153/0364/0218/0318/0339/0432/0353/0466/0469/0146)",
+      "4683d2c9 2026-12-29 T-0344 (TK-1205 / VER-0768): full Unicode 0..0x10FFFF parity in BtModel.js & CSV/sentinel/unkeyed fixes in hardware-io.py (PRP-0377/0386)",
+      "b4cdfa9b 2026-12-29 T-0345: shell restart backoff wake, Game Mode DND-off, Hyprland env/sources, apply-shell hypr/scripts & docs (TK-1200)",
+      "31c95d12 2026-12-29 T-0346 (TK-1201): shell, settings, and test hygiene fixes (PRP-0276/0293/0234/0383/0224/0285/0352)",
+      "de413338 2026-12-29 T-0344 (TK-1199): BtModel BiDi scrub, multi-NVIDIA PCI match, Vitals sleeping-GPU legend & KitTip PlainText verification (PRP-0349/0377/0386/0399)",
+      "856f1e33 2026-12-29 T-0343: index Guardian/battery-idle controls (PRP-0585) and harden nyxus-voiced guards (PRP-0586)",
+      "7d6497aa 2026-12-29 T-0342 Cycle 2: exact Undo/Redo mark-delta history & selection/moveLines fixes in Editor.qml (VER-0761)",
+      "7af7be83 2026-12-29 T-0342: Power sleep lock + battery idle controls (PRP-0204) & Editor Unicode/notice polish (PRP-0505)",
+      "ca093b9f 2026-12-29 T-0341: cache slow dell_smm hwmon reads and static metadata in vitals-io.py (PRP-0580)",
+      "402e3738 2026-12-29 T-0340: surface nyxus-shieldd guardian status and alerts in Security UI (PRP-0184)",
+      "2bca5335 2026-12-29 T-0339: separate doctor restore-points/backup checks and tighten scale baseline",
+      "4cde0c5c 2026-12-29 T-0330 cycle 2: the three points of Stage 1 VER-0750 (PRP-0576)",
+      "b7ca4ef2 2026-12-29 T-0330: the bar's smoke can no longer stand still for good (PRP-0576)",
+      "095464a1 2026-12-29 T-0338: fix AppSlot sync Component.Ready stall and Calculator short-window layout (PRP-0581, PRP-0421)",
+      "d7b96b20 2026-12-29 voice: timers and alarms reach the store",
+      "0bf97165 2026-12-29 T-0336: fix vitals-io /proc/net/dev parser and Store cold-start Uninstall fallback (PRP-0579, PRP-0578)",
+      "4811168f 2026-12-29 T-0335: harden viewer timer, media tag/WAV scan, and editor decoding (PRP-0475, PRP-0509, PRP-0502)",
+      "5a7375cc 2026-12-29 T-0334 cycle 2: rebuild i18n catalogues for Viewer save notice and harden Viewer.qml editProc guard",
+      "f7d16fc0 2026-12-29 T-0334: fix Store AppDoors queueing, Media cmd_play index race, and Photos save safety (PRP-0473/0382/0453/0456)",
+      "82c7a1d9 2026-12-29 T-0331: fix glass_rich missing-key default and Firewall apply pkexec timeout",
+      "1c56ac79 2026-12-29 T-0332: fix Mail marks/prefs/setkv safety, Notes index/save errors, Reader scroll finish, and PhotosBtn tooltip flip",
+      "5ad2dc7d 2026-12-28 T-0328: v2.1.1 hygiene fixes (lint, hardware-io Intel GPU, notes trash lock, updater error honesty, test flakes)"
+     ],
+     "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
+     "version": "1200.20261230-1"
+    },
     {
      "changes": [
       "766c46de 2026-12-28 T-0326: System Monitor shows how hard an Intel GPU works, not how long it was awake",
@@ -339,11 +399,24 @@
      "version": "1046.20261226-1"
     }
    ],
-   "version": "1159.20261228-1"
+   "version": "1200.20261230-1"
   },
   "nyxus-tools": {
-   "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
+   "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
    "history": [
+    {
+     "changes": [
+      "2681b740 2026-12-29 nyxus-update --repair: take a kernel that is downloaded already from the disk (T-0350, PRP-0590)",
+      "76379f9b 2026-12-29 T-0347 (TK-1207): backend, store, mail, and backup fixes (PRP-0185/0404/0206/0209/0425/0181/0308)",
+      "b4cdfa9b 2026-12-29 T-0345: shell restart backoff wake, Game Mode DND-off, Hyprland env/sources, apply-shell hypr/scripts & docs (TK-1200)",
+      "856f1e33 2026-12-29 T-0343: index Guardian/battery-idle controls (PRP-0585) and harden nyxus-voiced guards (PRP-0586)",
+      "8c55a7d2 2026-12-29 voice: Hey Nyxus hears by a word list, and only answers to its name",
+      "d7b96b20 2026-12-29 voice: timers and alarms reach the store",
+      "4cca1dcd 2026-12-29 voice: Hey Nyxus, the simple commands (open, timer, alarm, weather, day, battery, updates, health)"
+     ],
+     "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
+     "version": "400.20261230-1"
+    },
     {
      "changes": [
       "96dc84d3 2026-12-28 T-0325: code back to GPL-3.0-or-later; artwork new since 2.0.0 all rights reserved",
@@ -413,7 +486,7 @@
      "version": "369.20261226-1"
     }
    ],
-   "version": "392.20261228-1"
+   "version": "400.20261230-1"
   },
   "nyxus-wallpapers": {
    "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
@@ -459,5 +532,5 @@
    "version": "0.3.2-1.2"
   }
  },
- "release_commit": "766c46de4cb26a14fa5b9b1c0700fa09a9989c5e"
+ "release_commit": "cd1112dd7251c5c99e41c24b970640c132fa014e"
 }
