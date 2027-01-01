@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T07:38:49+00:00",
+ "generated": "2027-01-01T09:26:13+00:00",
  "packages": {
   "nyxus-apps": {
    "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
@@ -269,8 +269,15 @@
    "version": "51.20261228-1"
   },
   "nyxus-shell": {
-   "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
+   "commit": "392f2c62f0ca74b6217794ab8aeb972a48bfa86e",
    "history": [
+    {
+     "changes": [
+      "392f2c62 2027-01-01 T-0359 (TK-1249): a copy or move in Files goes on when the shell restarts"
+     ],
+     "commit": "392f2c62f0ca74b6217794ab8aeb972a48bfa86e",
+     "version": "1201.20270101-1"
+    },
     {
      "changes": [
       "2e820d09 2026-12-30 T-0347 (TK-1233): harden Flathub verified AppStream & cache I/O (Cycle 2)",
@@ -399,7 +406,7 @@
      "version": "1046.20261226-1"
     }
    ],
-   "version": "1200.20261230-1"
+   "version": "1201.20270101-1"
   },
   "nyxus-tools": {
    "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
@@ -532,5 +539,5 @@
    "version": "0.3.2-1.2"
   }
  },
- "release_commit": "cd1112dd7251c5c99e41c24b970640c132fa014e"
+ "release_commit": "c92c3d1e4db958161f484c95019efb4a6201899f"
 }
