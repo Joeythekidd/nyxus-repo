@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:26:13+00:00",
+ "generated": "2027-01-01T23:30:10+00:00",
  "packages": {
   "nyxus-apps": {
    "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
@@ -140,8 +140,16 @@
    "version": "10.20261228-1"
   },
   "nyxus-keyring": {
-   "commit": "2681b7404cc46875c55b2095dfde00da101a2b7d",
+   "commit": "3d3b72b2bc28128552c0ef59e932de9808bb9512",
    "history": [
+    {
+     "changes": [
+      "3d3b72b2 2027-01-01 T-0366 (TK-1260): what the first check found in the update check",
+      "869e6c22 2027-01-01 T-0366 (TK-1255): two update checks at once no longer spoil each other"
+     ],
+     "commit": "3d3b72b2bc28128552c0ef59e932de9808bb9512",
+     "version": "47.20270101-1"
+    },
     {
      "changes": [
       "2681b740 2026-12-29 nyxus-update --repair: take a kernel that is downloaded already from the disk (T-0350, PRP-0590)"
@@ -177,7 +185,7 @@
      "version": "39.20261225-1"
     }
    ],
-   "version": "45.20261229-1"
+   "version": "47.20270101-1"
   },
   "nyxus-look": {
    "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
@@ -269,8 +277,22 @@
    "version": "51.20261228-1"
   },
   "nyxus-shell": {
-   "commit": "392f2c62f0ca74b6217794ab8aeb972a48bfa86e",
+   "commit": "017789b70404f363c5af3e21499c6f0671bb03ed",
    "history": [
+    {
+     "changes": [
+      "017789b7 2027-01-01 T-0369 (TK-1273): Files never replaces what it just moved, undoes on sticks, and stops when a drive is full or gone",
+      "c2bb8d3c 2027-01-01 T-0367 (TK-1263): a dot on the icon of an app that wants attention; the tray hides an idle item",
+      "3b8c062c 2027-01-01 T-0362 (TK-1265): the image gets the same supervisor; four tests join the list",
+      "beaf7c79 2027-01-01 T-0362 (TK-1262): the bar and the Start menu stay on a small computer",
+      "3d3b72b2 2027-01-01 T-0366 (TK-1260): what the first check found in the update check",
+      "40cab917 2027-01-01 T-0365 (TK-1257): keep the helper Photos borrows from files-io.py",
+      "869e6c22 2027-01-01 T-0366 (TK-1255): two update checks at once no longer spoil each other",
+      "8c440c05 2027-01-01 T-0365 (TK-1253): a move to another drive keeps the original when the drive reports an error"
+     ],
+     "commit": "017789b70404f363c5af3e21499c6f0671bb03ed",
+     "version": "1211.20270101-1"
+    },
     {
      "changes": [
       "392f2c62 2027-01-01 T-0359 (TK-1249): a copy or move in Files goes on when the shell restarts"
@@ -406,11 +428,25 @@
      "version": "1046.20261226-1"
     }
    ],
-   "version": "1201.20270101-1"
+   "version": "1211.20270101-1"
   },
   "nyxus-tools": {
-   "commit": "cd1112dd7251c5c99e41c24b970640c132fa014e",
+   "commit": "0fb4cc95abfa8174e8a3b43a89bc690c27f35019",
    "history": [
+    {
+     "changes": [
+      "0fb4cc95 2027-01-01 T-0373: an exchanged kernel folder refuses the undo instead of leaving half a kernel",
+      "4344b98a 2027-01-01 T-0373 repair: only Nyxus's own exchanged folders go back in one piece; any other is left alone and named",
+      "a4252229 2027-01-01 T-0373: a copy left by an undo that was cut off is not handed to snapper",
+      "967500d3 2027-01-01 T-0373: Undo puts a folder back that an update exchanged as a whole, such as the sign-in screen",
+      "fe5f81cb 2027-01-01 T-0362 (TK-1262): the weak-computer check runs in the supervisor, the sign-in file stays as it was",
+      "beaf7c79 2027-01-01 T-0362 (TK-1262): the bar and the Start menu stay on a small computer",
+      "3d3b72b2 2027-01-01 T-0366 (TK-1260): what the first check found in the update check",
+      "869e6c22 2027-01-01 T-0366 (TK-1255): two update checks at once no longer spoil each other"
+     ],
+     "commit": "0fb4cc95abfa8174e8a3b43a89bc690c27f35019",
+     "version": "408.20270101-1"
+    },
     {
      "changes": [
       "2681b740 2026-12-29 nyxus-update --repair: take a kernel that is downloaded already from the disk (T-0350, PRP-0590)",
@@ -493,7 +529,7 @@
      "version": "369.20261226-1"
     }
    ],
-   "version": "400.20261230-1"
+   "version": "408.20270101-1"
   },
   "nyxus-wallpapers": {
    "commit": "96dc84d325de008bc1bdbf0672334a1c06755538",
@@ -539,5 +575,5 @@
    "version": "0.3.2-1.2"
   }
  },
- "release_commit": "c92c3d1e4db958161f484c95019efb4a6201899f"
+ "release_commit": "308d3a11a0332b59af02b09516b0947c2dac4d6d"
 }
